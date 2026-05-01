@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Obsidian Clipper Options</title>
+    <style>
+      body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 24px; max-width: 760px; }
+      label { display: block; margin-top: 12px; font-weight: 600; }
+      input { width: 100%; box-sizing: border-box; padding: 8px; margin-top: 6px; }
+      .row { margin-top: 16px; display: flex; gap: 8px; }
+      button { border: 0; border-radius: 8px; background: #0f766e; color: #fff; padding: 9px 12px; cursor: pointer; }
+      #status { margin-top: 12px; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <h1>Obsidian Clipper Options</h1>
+
+    <label for="openrouterApiKey">OpenRouter API Key</label>
+    <input id="openrouterApiKey" type="password" />
+
+    <label for="openrouterModel">OpenRouter Model Slug</label>
+    <input id="openrouterModel" type="text" value="anthropic/claude-sonnet-4.6" />
+
+    <label for="obsidianBaseUrl">Obsidian Base URL</label>
+    <input id="obsidianBaseUrl" type="text" value="https://127.0.0.1:27124" />
+
+    <label for="obsidianToken">Obsidian REST API Token</label>
+    <input id="obsidianToken" type="password" />
+
+    <label for="dailyHeading">Daily Note Heading</label>
+    <input id="dailyHeading" type="text" value="## Web Clips" />
+
+    <label for="maxPageChars">Max Page Chars</label>
+    <input id="maxPageChars" type="number" value="30000" min="1000" />
+
+    <div class="row">
+      <button id="saveBtn">Save</button>
+      <button id="testBtn" type="button">Test Connection</button>
+    </div>
+
+    <p id="status"></p>
+    <script src="options.js"></script>
+  </body>
+</html>

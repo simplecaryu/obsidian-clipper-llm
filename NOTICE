@@ -1,0 +1,9 @@
+obsidian-clipper-llm
+Copyright 2026 simplecaryu
+
+This product bundles Mozilla Readability.js, which is licensed under the
+Apache License, Version 2.0. The original source can be found at:
+https://github.com/mozilla/readability
+
+Readability is a standalone version of the readability library used for
+Firefox Reader View.

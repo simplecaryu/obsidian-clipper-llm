@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Obsidian Clipper",
+  "version": "1.0.0",
+  "description": "Summarize pages with OpenRouter and append to Obsidian daily notes.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "host_permissions": [
+    "https://openrouter.ai/*",
+    "https://127.0.0.1/*",
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "Obsidian Clipper"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "options_page": "src/options.html",
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+S"
+      },
+      "description": "Open Obsidian Clipper popup"
+    }
+  },
+  "icons": {
+    "16": "src/icons/icon16.png",
+    "32": "src/icons/icon32.png",
+    "48": "src/icons/icon48.png",
+    "128": "src/icons/icon128.png"
+  }
+}

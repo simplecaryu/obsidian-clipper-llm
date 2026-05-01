@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Obsidian Clipper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Obsidian Clipper</h1>
+      <textarea id="focusPrompt" placeholder="Focus (optional) — Enter to summarize, Shift+Enter for newline"></textarea>
+      <div class="row">
+        <button id="submitBtn">Summarize</button>
+        <button id="copyBtn" class="hidden">Copy summary</button>
+      </div>
+      <p id="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
